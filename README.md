@@ -31,8 +31,10 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 </p>
 
 <p align="center">
-  <a href="./README.md"><img src="./res/lang-es-active.svg" alt="Español" height="30"></a>
-  <a href="./README.en.md"><img src="./res/lang-en.svg" alt="English" height="30"></a>
+  <!-- languages:start · node res/scripts/lang-bar.mjs -->
+  <a href="#readme-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/languages/es-active-dark.svg"><img src="./res/languages/es-active-light.svg" alt="Español" height="32"></picture></a>
+  <a href="./README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/languages/en-inactive-dark.svg"><img src="./res/languages/en-inactive-light.svg" alt="English" height="32"></picture></a>
+<!-- languages:end -->
 </p>
 
 <p align="center">
@@ -45,8 +47,8 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 
 ## :octocat: ‎ <sup><sub><samp>¡HOLA! ¡GRACIAS POR VENIR!</samp></sub></sup>
 
-<img src="./res/info.png" align="right"
-     alt="Info" width="200" height="320">
+<img src="./res/info-es.png" align="right"
+     alt="Ilustración: ¿Estás bien?" width="200" height="320">
      
 Descripción del proyecto.
 

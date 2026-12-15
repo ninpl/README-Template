@@ -33,8 +33,10 @@ NEVER SKIP / IGNORE / AVOID README
 </p>
 
 <p align="center">
-  <a href="./README.md"><img src="./res/lang-es.svg" alt="Español" height="30"></a>
-  <a href="./README.en.md"><img src="./res/lang-en-active.svg" alt="English" height="30"></a>
+  <!-- languages:start · node res/scripts/lang-bar.mjs -->
+  <a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/languages/es-inactive-dark.svg"><img src="./res/languages/es-inactive-light.svg" alt="Español" height="32"></picture></a>
+  <a href="#readme-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/languages/en-active-dark.svg"><img src="./res/languages/en-active-light.svg" alt="English" height="32"></picture></a>
+<!-- languages:end -->
 </p>
 
 <p align="center">
@@ -48,7 +50,7 @@ NEVER SKIP / IGNORE / AVOID README
 ## :octocat: ‎ <sup><sub><samp>HI THERE! THANKS FOR DROPPING BY!</samp></sub></sup>
 
 <img src="./res/info.png" align="right"
-     alt="Info" width="200" height="320">
+     alt="Illustration: You okay?" width="200" height="320">
      
 Project description.
 
