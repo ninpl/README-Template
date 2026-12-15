@@ -14,6 +14,15 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 <p align="center"><em>Una base visual, clara y personalizable para presentar tu proyecto.</em></p>
 
 <p align="center">
+  <!-- insignias:inicio · node res/automatizacion/generar-insignias.mjs -->
+  <a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=versi%C3%B3n&sort=semver" alt="versión" title="versión"></a>
+  <a href="https://github.com/ninpl/README-Template/releases"><img src="https://img.shields.io/github/downloads/ninpl/README-Template/total?style=flat&label=descargas" alt="descargas" title="descargas"></a>
+  <a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=licencia" alt="licencia" title="licencia"></a>
+  <a href="https://github.com/ninpl/README-Template/stargazers"><img src="https://img.shields.io/github/stars/ninpl/README-Template?style=flat&label=estrellas&logo=github" alt="estrellas" title="estrellas"></a>
+<!-- insignias:fin -->
+</p>
+
+<p align="center">
   <a href="https://unity.com/">
     <img src="https://img.shields.io/badge/Unity-2019.4%2B-brightgreen" alt="Unity">
   </a>

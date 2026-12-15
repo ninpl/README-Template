@@ -14,6 +14,15 @@
 <p align="center"><em>用于介绍项目的清晰、直观且可自定义的 README 模板。</em></p>
 
 <p align="center">
+  <!-- insignias:inicio · node res/automatizacion/generar-insignias.mjs -->
+  <a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=%E7%89%88%E6%9C%AC&sort=semver" alt="版本" title="版本"></a>
+  <a href="https://github.com/ninpl/README-Template/releases"><img src="https://img.shields.io/github/downloads/ninpl/README-Template/total?style=flat&label=%E4%B8%8B%E8%BD%BD%E9%87%8F" alt="下载量" title="下载量"></a>
+  <a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=%E8%AE%B8%E5%8F%AF%E8%AF%81" alt="许可证" title="许可证"></a>
+  <a href="https://github.com/ninpl/README-Template/stargazers"><img src="https://img.shields.io/github/stars/ninpl/README-Template?style=flat&label=%E6%98%9F%E6%A0%87&logo=github" alt="星标" title="星标"></a>
+<!-- insignias:fin -->
+</p>
+
+<p align="center">
   <a href="https://unity.com/"><img src="https://img.shields.io/badge/Unity-2019.4%2B-brightgreen" alt="Unity"></a>
   <a href="https://docs.unity3d.com/2019.4/Documentation/Manual/dotnetProfileSupport.html"><img src="https://img.shields.io/badge/.NET-4.x-blue" alt=".NET"></a>
 </p>
