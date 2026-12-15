@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="32" viewBox="0 0 112 32" role="img" aria-labelledby="titulo">
+  <title id="titulo">简体中文（当前语言）</title>
+  <rect x=".5" y=".5" width="111" height="31" rx="8" fill="#f0f6fc" stroke="#f0f6fc"/>
+  <text x="56" y="21" fill="#24292f" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">简体中文</text>
+</svg>

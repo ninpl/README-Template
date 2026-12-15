@@ -31,10 +31,12 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 </p>
 
 <p align="center">
-  <!-- languages:start · node res/scripts/lang-bar.mjs -->
-  <a href="#readme-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/languages/es-active-dark.svg"><img src="./res/languages/es-active-light.svg" alt="Español" height="32"></picture></a>
-  <a href="./README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/languages/en-inactive-dark.svg"><img src="./res/languages/en-inactive-light.svg" alt="English" height="32"></picture></a>
-<!-- languages:end -->
+  <!-- idiomas:inicio · node res/automatizacion/generar-barra-idiomas.mjs -->
+  <a href="#readme-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/espanol-activo-oscuro.svg"><img src="./res/idiomas/espanol-activo-claro.svg" alt="Español" height="32"></picture></a>
+  <a href="./README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/ingles-inactivo-oscuro.svg"><img src="./res/idiomas/ingles-inactivo-claro.svg" alt="English" height="32"></picture></a>
+  <a href="./README.jp.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/japones-inactivo-oscuro.svg"><img src="./res/idiomas/japones-inactivo-claro.svg" alt="日本語" height="32"></picture></a>
+  <a href="./README.zh.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/chino-inactivo-oscuro.svg"><img src="./res/idiomas/chino-inactivo-claro.svg" alt="简体中文" height="32"></picture></a>
+<!-- idiomas:fin -->
 </p>
 
 <p align="center">
@@ -47,7 +49,7 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 
 ## :octocat: ‎ <sup><sub><samp>¡HOLA! ¡GRACIAS POR VENIR!</samp></sub></sup>
 
-<img src="./res/info-es.png" align="right"
+<img src="./res/info-espanol.png" align="right"
      alt="Ilustración: ¿Estás bien?" width="200" height="320">
      
 Descripción del proyecto.

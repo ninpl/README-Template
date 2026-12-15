@@ -33,10 +33,12 @@ NEVER SKIP / IGNORE / AVOID README
 </p>
 
 <p align="center">
-  <!-- languages:start · node res/scripts/lang-bar.mjs -->
-  <a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/languages/es-inactive-dark.svg"><img src="./res/languages/es-inactive-light.svg" alt="Español" height="32"></picture></a>
-  <a href="#readme-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/languages/en-active-dark.svg"><img src="./res/languages/en-active-light.svg" alt="English" height="32"></picture></a>
-<!-- languages:end -->
+  <!-- idiomas:inicio · node res/automatizacion/generar-barra-idiomas.mjs -->
+  <a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/espanol-inactivo-oscuro.svg"><img src="./res/idiomas/espanol-inactivo-claro.svg" alt="Español" height="32"></picture></a>
+  <a href="#readme-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/ingles-activo-oscuro.svg"><img src="./res/idiomas/ingles-activo-claro.svg" alt="English" height="32"></picture></a>
+  <a href="./README.jp.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/japones-inactivo-oscuro.svg"><img src="./res/idiomas/japones-inactivo-claro.svg" alt="日本語" height="32"></picture></a>
+  <a href="./README.zh.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/chino-inactivo-oscuro.svg"><img src="./res/idiomas/chino-inactivo-claro.svg" alt="简体中文" height="32"></picture></a>
+<!-- idiomas:fin -->
 </p>
 
 <p align="center">
@@ -49,7 +51,7 @@ NEVER SKIP / IGNORE / AVOID README
 
 ## :octocat: ‎ <sup><sub><samp>HI THERE! THANKS FOR DROPPING BY!</samp></sub></sup>
 
-<img src="./res/info.png" align="right"
+<img src="./res/info-ingles.png" align="right"
      alt="Illustration: You okay?" width="200" height="320">
      
 Project description.
