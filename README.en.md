@@ -8,12 +8,11 @@ NEVER SKIP / IGNORE / AVOID README
 
 
 <h1 align="center">
-  <br>
-    <a href="https://github.com/ninpl/README-Template"><img src="./res/logo.png" alt="LogoRepo" width="100"></a>
-  <br>
-  README-Template
-  <br>
+  <a href="https://github.com/ninpl/README-Template"><img src="./res/logo.png" alt="README-Template" width="96"></a>
+  <br>README-Template
 </h1>
+
+<p align="center"><em>A clear, visual and customizable starting point for presenting your project.</em></p>
 
 <p align="center">
   <a href="https://unity.com/">
@@ -25,24 +24,17 @@ NEVER SKIP / IGNORE / AVOID README
   </a>
 </p>
 
-<pre align="center">
-  <a href="#setup">SETUP</a> • <a href="#dependencies">DEPENDENCIES</a> • <a href="#download">DOWNLOAD</a> • <a href="#contributors">CONTRIBUTORS</a> • <a href="#license">LICENSE</a>
-</pre>
-<h1>
-  <a href="#--------">
-    <img alt="" align="right" src="https://badges.pufler.dev/visits/owl4ce/dotfiles?style=flat-square&label=&color=000000&logo=github&logoColor=white&labelColor=000000"/>
-  </a>
-</h1>
+<p align="center">
+  <a href="#setup">Setup</a> &nbsp;·&nbsp;
+  <a href="#dependencies">Dependencies</a> &nbsp;·&nbsp;
+  <a href="#download">Download</a> &nbsp;·&nbsp;
+  <a href="#contributors">Contributors</a> &nbsp;·&nbsp;
+  <a href="#license">License</a>
+</p>
 
 <p align="center">
-<sup>
-      <img src="./res/idioma.png" width="18" height="18">
-      <sup>
-            <a href="./README.md">Spanish</a>,
-            English,
-            <a href="./README.md">Chinese (中文)</a>,
-      </sup>
-</sup>
+  <a href="./README.md"><img src="./res/lang-es.svg" alt="Español" height="30"></a>
+  <a href="./README.en.md"><img src="./res/lang-en-active.svg" alt="English" height="30"></a>
 </p>
 
 <p align="center">
