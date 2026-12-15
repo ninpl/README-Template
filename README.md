@@ -7,7 +7,7 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 </div>
 
 <h1 align="center">
-  <a href="https://github.com/ninpl/README-Template"><img src="./res/logo.png" alt="README-Template" width="96"></a>
+  <a href="https://github.com/ninpl/README-Template"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/logo-oscuro.svg"><img src="./res/logo-claro.svg" alt="README-Template" width="96"></picture></a>
   <br>README-Template
 </h1>
 
