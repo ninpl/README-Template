@@ -41,7 +41,7 @@
 
 ## :octocat: ‎ <sup><sub><samp>你好！感谢访问！</samp></sub></sup>
 
-<img src="./res/info-chino.png" align="right" alt="插图文字：你还好吗？" width="200" height="320">
+<img src="./res/info-chino.png" align="right" alt="插图文字：你还好吗？" width="300">
 
 在此介绍项目。
 

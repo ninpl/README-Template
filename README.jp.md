@@ -41,7 +41,7 @@ READMEを読み飛ばさないでください
 
 ## :octocat: ‎ <sup><sub><samp>こんにちは！ご覧いただきありがとうございます！</samp></sub></sup>
 
-<img src="./res/info-japones.png" align="right" alt="イラスト内の文字：大丈夫？" width="200" height="320">
+<img src="./res/info-japones.png" align="right" alt="イラスト内の文字：大丈夫？" width="300">
 
 プロジェクトの説明をここに記入します。
 

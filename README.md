@@ -50,7 +50,7 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 ## :octocat: ‎ <sup><sub><samp>¡HOLA! ¡GRACIAS POR VENIR!</samp></sub></sup>
 
 <img src="./res/info-espanol.png" align="right"
-     alt="Ilustración: ¿Estás bien?" width="200" height="320">
+     alt="Ilustración: ¿Estás bien?" width="300">
      
 Descripción del proyecto.
 

@@ -52,7 +52,7 @@ NEVER SKIP / IGNORE / AVOID README
 ## :octocat: ‎ <sup><sub><samp>HI THERE! THANKS FOR DROPPING BY!</samp></sub></sup>
 
 <img src="./res/info-ingles.png" align="right"
-     alt="Illustration: You okay?" width="200" height="320">
+     alt="Illustration: You okay?" width="300">
      
 Project description.
 
