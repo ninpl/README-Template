@@ -17,11 +17,7 @@
   <!-- insignias:inicio · node res/automatizacion/generar-insignias.mjs -->
 <a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=%E7%89%88%E6%9C%AC&sort=semver" alt="版本" title="版本"></a>&nbsp;<a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=%E8%AE%B8%E5%8F%AF%E8%AF%81" alt="许可证" title="许可证"></a>
 <!-- insignias:fin -->
-</p>
-
-<p align="center">
-  <a href="https://unity.com/"><img src="https://img.shields.io/badge/Unity-2019.4%2B-brightgreen" alt="Unity"></a>
-  <a href="https://docs.unity3d.com/2019.4/Documentation/Manual/dotnetProfileSupport.html"><img src="https://img.shields.io/badge/.NET-4.x-blue" alt=".NET"></a>
+<a href="https://unity.com/"><img src="https://img.shields.io/badge/Unity-2019.4%2B-brightgreen" alt="Unity"></a>&nbsp;<a href="https://docs.unity3d.com/2019.4/Documentation/Manual/dotnetProfileSupport.html"><img src="https://img.shields.io/badge/.NET-4.x-blue" alt=".NET"></a>
 </p>
 
 <pre align="center">

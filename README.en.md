@@ -18,16 +18,7 @@ NEVER SKIP / IGNORE / AVOID README
   <!-- insignias:inicio · node res/automatizacion/generar-insignias.mjs -->
 <a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=release&sort=semver" alt="release" title="release"></a>&nbsp;<a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=license" alt="license" title="license"></a>
 <!-- insignias:fin -->
-</p>
-
-<p align="center">
-  <a href="https://unity.com/">
-    <img src="https://img.shields.io/badge/Unity-2019.4%2B-brightgreen"
-         alt="Unity">
-  </a>
-  <a href="https://docs.unity3d.com/2019.4/Documentation/Manual/dotnetProfileSupport.html">
-    <img src="https://img.shields.io/badge/.NET-4.x-blue">
-  </a>
+<a href="https://unity.com/"><img src="https://img.shields.io/badge/Unity-2019.4%2B-brightgreen" alt="Unity"></a>&nbsp;<a href="https://docs.unity3d.com/2019.4/Documentation/Manual/dotnetProfileSupport.html"><img src="https://img.shields.io/badge/.NET-4.x-blue" alt=".NET"></a>
 </p>
 
 <pre align="center">
