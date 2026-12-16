@@ -15,10 +15,7 @@ READMEを読み飛ばさないでください
 
 <p align="center">
   <!-- insignias:inicio · node res/automatizacion/generar-insignias.mjs -->
-  <a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9&sort=semver" alt="リリース" title="リリース"></a>
-  <a href="https://github.com/ninpl/README-Template/releases"><img src="https://img.shields.io/github/downloads/ninpl/README-Template/total?style=flat&label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89" alt="ダウンロード" title="ダウンロード"></a>
-  <a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9" alt="ライセンス" title="ライセンス"></a>
-  <a href="https://github.com/ninpl/README-Template/stargazers"><img src="https://img.shields.io/github/stars/ninpl/README-Template?style=flat&label=%E3%82%B9%E3%82%BF%E3%83%BC&logo=github" alt="スター" title="スター"></a>
+<a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9&sort=semver" alt="リリース" title="リリース"></a>&nbsp;<a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9" alt="ライセンス" title="ライセンス"></a>
 <!-- insignias:fin -->
 </p>
 
@@ -27,13 +24,13 @@ READMEを読み飛ばさないでください
   <a href="https://docs.unity3d.com/2019.4/Documentation/Manual/dotnetProfileSupport.html"><img src="https://img.shields.io/badge/.NET-4.x-blue" alt=".NET"></a>
 </p>
 
-<p align="center">
+<pre align="center">
   <a href="#設定">設定</a> &nbsp;·&nbsp;
   <a href="#依存関係">依存関係</a> &nbsp;·&nbsp;
   <a href="#ダウンロード">ダウンロード</a> &nbsp;·&nbsp;
   <a href="#コントリビューター">コントリビューター</a> &nbsp;·&nbsp;
   <a href="#ライセンス">ライセンス</a>
-</p>
+</pre>
 
 <p align="center">
   <!-- idiomas:inicio · node res/automatizacion/generar-barra-idiomas.mjs -->

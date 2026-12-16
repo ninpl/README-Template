@@ -15,10 +15,7 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 
 <p align="center">
   <!-- insignias:inicio · node res/automatizacion/generar-insignias.mjs -->
-  <a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=versi%C3%B3n&sort=semver" alt="versión" title="versión"></a>
-  <a href="https://github.com/ninpl/README-Template/releases"><img src="https://img.shields.io/github/downloads/ninpl/README-Template/total?style=flat&label=descargas" alt="descargas" title="descargas"></a>
-  <a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=licencia" alt="licencia" title="licencia"></a>
-  <a href="https://github.com/ninpl/README-Template/stargazers"><img src="https://img.shields.io/github/stars/ninpl/README-Template?style=flat&label=estrellas&logo=github" alt="estrellas" title="estrellas"></a>
+<a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=versi%C3%B3n&sort=semver" alt="versión" title="versión"></a>&nbsp;<a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=licencia" alt="licencia" title="licencia"></a>
 <!-- insignias:fin -->
 </p>
 
@@ -31,13 +28,13 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
   </a>
 </p>
 
-<p align="center">
+<pre align="center">
   <a href="#configuracion">Configuración</a> &nbsp;·&nbsp;
   <a href="#dependencias">Dependencias</a> &nbsp;·&nbsp;
   <a href="#descargar">Descargar</a> &nbsp;·&nbsp;
   <a href="#colaboradores">Colaboradores</a> &nbsp;·&nbsp;
   <a href="#licencia">Licencia</a>
-</p>
+</pre>
 
 <p align="center">
   <!-- idiomas:inicio · node res/automatizacion/generar-barra-idiomas.mjs -->

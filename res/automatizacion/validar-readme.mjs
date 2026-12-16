@@ -34,6 +34,12 @@ function validarBloque(documento, contenido, nombre, cantidadEsperada) {
   if (cantidad !== cantidadEsperada) {
     errores.push(`${documento}: el bloque ${nombre} contiene ${cantidad} enlaces; se esperaban ${cantidadEsperada}`);
   }
+  if (nombre === 'insignias' && (bloque[1].match(/<a\s+href=/g) ?? []).length > 0) {
+    const lineasConInsignias = bloque[1].split(/\r?\n/).filter((linea) => /<a\s+href=/.test(linea)).length;
+    if (lineasConInsignias !== 1) {
+      errores.push(`${documento}: las insignias deben aparecer en una sola línea`);
+    }
+  }
 }
 
 for (const documento of documentos) {
@@ -46,7 +52,7 @@ for (const documento of documentos) {
   }
 
   validarBloque(documento, contenido, 'idiomas', 4);
-  validarBloque(documento, contenido, 'insignias', 4);
+  validarBloque(documento, contenido, 'insignias', 2);
 
   // Valida destinos de imágenes, hojas de idioma y enlaces relativos en HTML/Markdown.
   const referenciasHtml = [...contenido.matchAll(/(?:href|src|srcset)="(\.[^"]+)"/g)].map((coincidencia) => coincidencia[1]);

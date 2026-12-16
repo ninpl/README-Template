@@ -38,8 +38,8 @@ for (const documento of documentos) {
     const urlImagen = crearUrlInsignia(insignia, etiqueta);
     const urlDestino = `https://github.com/${configuracion.repositorio}/${insignia.destino}`;
     const textoAlternativo = escaparHtml(etiqueta);
-    return `  <a href="${urlDestino}"><img src="${urlImagen}" alt="${textoAlternativo}" title="${textoAlternativo}"></a>`;
-  }).join(salto);
+    return `<a href="${urlDestino}"><img src="${urlImagen}" alt="${textoAlternativo}" title="${textoAlternativo}"></a>`;
+  }).join('&nbsp;');
   const bloque = `<!-- insignias:inicio · node res/automatizacion/generar-insignias.mjs -->${salto}${imagenes}${salto}<!-- insignias:fin -->`;
   const actualizado = contenido.replace(/<!--[ ]*insignias:inicio[^\n]*-->[\s\S]*?<!--[ ]*insignias:fin[ ]*-->/, bloque);
 

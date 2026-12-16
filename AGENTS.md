@@ -37,7 +37,7 @@ El README existente y sus recursos son la fuente de verdad para preservar la ese
 ## 4. Recursos y automatización
 
 - Antes de modificar un recurso, busca todas sus referencias en los cuatro README y los scripts.
-- Conserva los marcadores de bloques generados (`idiomas` e `insignias`) y sus cantidades esperadas.
+- Conserva los marcadores de bloques generados (`idiomas` e `insignias`); el bloque de insignias contiene dos elementos en una sola línea y la navegación usa `<pre align="center">`.
 - Si modificas una plantilla de generación, regenera los SVG o bloques afectados y deja los archivos generados sincronizados.
 - Mantén los textos, nombres y comentarios de los scripts en español; explica las secciones y decisiones no obvias con comentarios útiles.
 - No añadas dependencias si Node.js y las herramientas existentes bastan.

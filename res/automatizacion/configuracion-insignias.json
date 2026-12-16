@@ -16,17 +16,6 @@
       }
     },
     {
-      "ruta": "github/downloads",
-      "sufijo": "/total",
-      "destino": "releases",
-      "etiquetas": {
-        "es": "descargas",
-        "en": "downloads",
-        "jp": "ダウンロード",
-        "zh": "下载量"
-      }
-    },
-    {
       "ruta": "github/license",
       "sufijo": "",
       "destino": "blob/master/LICENSE",
@@ -35,20 +24,6 @@
         "en": "license",
         "jp": "ライセンス",
         "zh": "许可证"
-      }
-    },
-    {
-      "ruta": "github/stars",
-      "sufijo": "",
-      "destino": "stargazers",
-      "etiquetas": {
-        "es": "estrellas",
-        "en": "stars",
-        "jp": "スター",
-        "zh": "星标"
-      },
-      "parametros": {
-        "logo": "github"
       }
     }
   ]
