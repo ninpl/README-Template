@@ -8,12 +8,20 @@ NEVER SKIP / IGNORE / AVOID README
 
 
 <h1 align="center">
-  <br>
-    <a href="https://github.com/ninpl/README-Template"><img src="./res/logo.png" alt="LogoRepo" width="100"></a>
-  <br>
-  README-Template
-  <br>
+  <a href="https://github.com/ninpl/README-Template"><img src="./res/logo.png" alt="README-Template" width="96"></a>
+  <br>README-Template
 </h1>
+
+<p align="center"><em>A clear, visual and customizable starting point for presenting your project.</em></p>
+
+<p align="center">
+  <!-- insignias:inicio · node res/automatizacion/generar-insignias.mjs -->
+  <a href="https://github.com/ninpl/README-Template/releases/latest"><img src="https://img.shields.io/github/v/release/ninpl/README-Template?style=flat&label=release&sort=semver" alt="release" title="release"></a>
+  <a href="https://github.com/ninpl/README-Template/releases"><img src="https://img.shields.io/github/downloads/ninpl/README-Template/total?style=flat&label=downloads" alt="downloads" title="downloads"></a>
+  <a href="https://github.com/ninpl/README-Template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ninpl/README-Template?style=flat&label=license" alt="license" title="license"></a>
+  <a href="https://github.com/ninpl/README-Template/stargazers"><img src="https://img.shields.io/github/stars/ninpl/README-Template?style=flat&label=stars&logo=github" alt="stars" title="stars"></a>
+<!-- insignias:fin -->
+</p>
 
 <p align="center">
   <a href="https://unity.com/">
@@ -25,38 +33,35 @@ NEVER SKIP / IGNORE / AVOID README
   </a>
 </p>
 
-<pre align="center">
-  <a href="#setup">SETUP</a> • <a href="#dependencies">DEPENDENCIES</a> • <a href="#download">DOWNLOAD</a> • <a href="#contributors">CONTRIBUTORS</a> • <a href="#license">LICENSE</a>
-</pre>
-<h1>
-  <a href="#--------">
-    <img alt="" align="right" src="https://badges.pufler.dev/visits/owl4ce/dotfiles?style=flat-square&label=&color=000000&logo=github&logoColor=white&labelColor=000000"/>
-  </a>
-</h1>
-
 <p align="center">
-<sup>
-      <img src="./res/idioma.png" width="18" height="18">
-      <sup>
-            <a href="./README.md">Spanish</a>,
-            English,
-            <a href="./README.md">Chinese (中文)</a>,
-      </sup>
-</sup>
+  <a href="#setup">Setup</a> &nbsp;·&nbsp;
+  <a href="#dependencies">Dependencies</a> &nbsp;·&nbsp;
+  <a href="#download">Download</a> &nbsp;·&nbsp;
+  <a href="#contributors">Contributors</a> &nbsp;·&nbsp;
+  <a href="#license">License</a>
 </p>
 
 <p align="center">
-  <img src="./res/fondo.png" width=600 alt="Screenshot of Example">
+  <!-- idiomas:inicio · node res/automatizacion/generar-barra-idiomas.mjs -->
+  <a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/espanol-inactivo-oscuro.svg"><img src="./res/idiomas/espanol-inactivo-claro.svg" alt="Español" height="32"></picture></a>
+  <a href="#readme-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/ingles-activo-oscuro.svg"><img src="./res/idiomas/ingles-activo-claro.svg" alt="English" height="32"></picture></a>
+  <a href="./README.jp.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/japones-inactivo-oscuro.svg"><img src="./res/idiomas/japones-inactivo-claro.svg" alt="日本語" height="32"></picture></a>
+  <a href="./README.zh.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./res/idiomas/chino-inactivo-oscuro.svg"><img src="./res/idiomas/chino-inactivo-claro.svg" alt="简体中文" height="32"></picture></a>
+<!-- idiomas:fin -->
 </p>
 
 <p align="center">
-  <em>Example of what is shown in the descriptive image/gif above. Check it out at <a href="https://github.com/ninpl/README-Template">xx.doc</a>.</em>
+  <img src="./res/fondo.png" width="600" alt="Conceptual README layout mockup">
+</p>
+
+<p align="center">
+  <em>Conceptual layout mockup. Replace it with a screenshot or illustration of your project.</em>
 </p>
 
 ## :octocat: ‎ <sup><sub><samp>HI THERE! THANKS FOR DROPPING BY!</samp></sub></sup>
 
-<img src="./res/info.png" align="right"
-     alt="Info" width="200" height="320">
+<img src="./res/info-ingles.png" align="right"
+     alt="Illustration: You okay?" width="300">
      
 Project description.
 
@@ -124,5 +129,5 @@ The project is now maintained by [N9+](https://github.com/ninpl) with help from 
 </pre>
 
 <pre align="center">
-  <a href="#------------------readme-template--">BACK TO TOP</a>
+  <a href="#readme-template">BACK TO TOP</a>
 </pre>

@@ -1,0 +1,55 @@
+{
+  "repositorio": "ninpl/README-Template",
+  "insignias": [
+    {
+      "ruta": "github/v/release",
+      "sufijo": "",
+      "destino": "releases/latest",
+      "etiquetas": {
+        "es": "versión",
+        "en": "release",
+        "jp": "リリース",
+        "zh": "版本"
+      },
+      "parametros": {
+        "sort": "semver"
+      }
+    },
+    {
+      "ruta": "github/downloads",
+      "sufijo": "/total",
+      "destino": "releases",
+      "etiquetas": {
+        "es": "descargas",
+        "en": "downloads",
+        "jp": "ダウンロード",
+        "zh": "下载量"
+      }
+    },
+    {
+      "ruta": "github/license",
+      "sufijo": "",
+      "destino": "blob/master/LICENSE",
+      "etiquetas": {
+        "es": "licencia",
+        "en": "license",
+        "jp": "ライセンス",
+        "zh": "许可证"
+      }
+    },
+    {
+      "ruta": "github/stars",
+      "sufijo": "",
+      "destino": "stargazers",
+      "etiquetas": {
+        "es": "estrellas",
+        "en": "stars",
+        "jp": "スター",
+        "zh": "星标"
+      },
+      "parametros": {
+        "logo": "github"
+      }
+    }
+  ]
+}

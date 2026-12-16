@@ -1,0 +1,38 @@
+name: Validar README
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    name: Validar README y recursos
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Regenerar idiomas e insignias
+        run: |
+          node res/automatizacion/generar-barra-idiomas.mjs
+          node res/automatizacion/generar-insignias.mjs
+
+      - name: Validar enlaces y bloques locales
+        run: node res/automatizacion/validar-readme.mjs
+
+      - name: Comprobar que los archivos generados están sincronizados
+        run: |
+          git diff --exit-code
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git status --short
+            exit 1
+          fi
