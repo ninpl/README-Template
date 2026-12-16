@@ -31,11 +31,7 @@ NEVER SKIP / IGNORE / AVOID README
 </p>
 
 <pre align="center">
-  <a href="#setup">Setup</a> &nbsp;·&nbsp;
-  <a href="#dependencies">Dependencies</a> &nbsp;·&nbsp;
-  <a href="#download">Download</a> &nbsp;·&nbsp;
-  <a href="#contributors">Contributors</a> &nbsp;·&nbsp;
-  <a href="#license">License</a>
+<a href="#setup">SETUP</a> • <a href="#dependencies">DEPENDENCIES</a> • <a href="#download">DOWNLOAD</a> • <a href="#contributors">CONTRIBUTORS</a> • <a href="#license">LICENSE</a>
 </pre>
 
 <p align="center">

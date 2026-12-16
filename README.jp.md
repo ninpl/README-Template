@@ -25,11 +25,7 @@ READMEを読み飛ばさないでください
 </p>
 
 <pre align="center">
-  <a href="#設定">設定</a> &nbsp;·&nbsp;
-  <a href="#依存関係">依存関係</a> &nbsp;·&nbsp;
-  <a href="#ダウンロード">ダウンロード</a> &nbsp;·&nbsp;
-  <a href="#コントリビューター">コントリビューター</a> &nbsp;·&nbsp;
-  <a href="#ライセンス">ライセンス</a>
+<a href="#設定">設定</a> • <a href="#依存関係">依存関係</a> • <a href="#ダウンロード">ダウンロード</a> • <a href="#コントリビューター">コントリビューター</a> • <a href="#ライセンス">ライセンス</a>
 </pre>
 
 <p align="center">

@@ -25,11 +25,7 @@
 </p>
 
 <pre align="center">
-  <a href="#配置">配置</a> &nbsp;·&nbsp;
-  <a href="#依赖项">依赖项</a> &nbsp;·&nbsp;
-  <a href="#下载">下载</a> &nbsp;·&nbsp;
-  <a href="#贡献者">贡献者</a> &nbsp;·&nbsp;
-  <a href="#许可证">许可证</a>
+<a href="#配置">配置</a> • <a href="#依赖项">依赖项</a> • <a href="#下载">下载</a> • <a href="#贡献者">贡献者</a> • <a href="#许可证">许可证</a>
 </pre>
 
 <p align="center">

@@ -29,11 +29,7 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 </p>
 
 <pre align="center">
-  <a href="#configuracion">Configuración</a> &nbsp;·&nbsp;
-  <a href="#dependencias">Dependencias</a> &nbsp;·&nbsp;
-  <a href="#descargar">Descargar</a> &nbsp;·&nbsp;
-  <a href="#colaboradores">Colaboradores</a> &nbsp;·&nbsp;
-  <a href="#licencia">Licencia</a>
+<a href="#configuracion">CONFIGURACION</a> • <a href="#dependencias">DEPENDENCIAS</a> • <a href="#descargar">DESCARGAR</a> • <a href="#colaboradores">COLABORADORES</a> • <a href="#licencia">LICENCIA</a>
 </pre>
 
 <p align="center">
