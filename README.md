@@ -49,11 +49,11 @@ NUNCA OMITIR / IGNORAR / EVITAR LEERME
 </p>
 
 <p align="center">
-  <img src="./res/fondo.png" width=600 alt="Imagen del ejemplo">
+  <img src="./res/fondo.png" width="600" alt="Maqueta conceptual del README">
 </p>
 
 <p align="center">
-  <em>Ejemplo de lo que se muestra en la imagen/gif de arriba. Compruébalo en <a href="https://github.com/ninpl/README-Template">xx.doc</a>.</em>
+  <em>Maqueta de la distribución visual. Sustitúyela por una captura o ilustración de tu proyecto.</em>
 </p>
 
 ## :octocat: ‎ <sup><sub><samp>¡HOLA! ¡GRACIAS POR VENIR!</samp></sub></sup>
@@ -146,5 +146,5 @@ El proyecto esta mantenido por [N9+](https://github.com/ninpl) con ayuda de los 
 </pre>
 
 <pre align="center">
-  <a href="#readme">VOLVER ARRIBA</a>
+  <a href="#readme-template">VOLVER ARRIBA</a>
 </pre>

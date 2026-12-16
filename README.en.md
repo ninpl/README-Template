@@ -51,11 +51,11 @@ NEVER SKIP / IGNORE / AVOID README
 </p>
 
 <p align="center">
-  <img src="./res/fondo.png" width=600 alt="Screenshot of Example">
+  <img src="./res/fondo.png" width="600" alt="Conceptual README layout mockup">
 </p>
 
 <p align="center">
-  <em>Example of what is shown in the descriptive image/gif above. Check it out at <a href="https://github.com/ninpl/README-Template">xx.doc</a>.</em>
+  <em>Conceptual layout mockup. Replace it with a screenshot or illustration of your project.</em>
 </p>
 
 ## :octocat: ‎ <sup><sub><samp>HI THERE! THANKS FOR DROPPING BY!</samp></sub></sup>
@@ -129,5 +129,5 @@ The project is now maintained by [N9+](https://github.com/ninpl) with help from 
 </pre>
 
 <pre align="center">
-  <a href="#------------------readme-template--">BACK TO TOP</a>
+  <a href="#readme-template">BACK TO TOP</a>
 </pre>

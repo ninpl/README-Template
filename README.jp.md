@@ -44,9 +44,9 @@ READMEを読み飛ばさないでください
 <!-- idiomas:fin -->
 </p>
 
-<p align="center"><img src="./res/fondo.png" width="600" alt="READMEのレイアウト例"></p>
+<p align="center"><img src="./res/fondo.png" width="600" alt="READMEのレイアウト概念図"></p>
 
-<p align="center"><em>上の画像の表示例です。<a href="https://github.com/ninpl/README-Template">xx.doc</a>でご確認ください。</em></p>
+<p align="center"><em>レイアウトの概念図です。プロジェクトのスクリーンショットやイラストに差し替えてください。</em></p>
 
 ## :octocat: ‎ <sup><sub><samp>こんにちは！ご覧いただきありがとうございます！</samp></sub></sup>
 

@@ -44,9 +44,9 @@
 <!-- idiomas:fin -->
 </p>
 
-<p align="center"><img src="./res/fondo.png" width="600" alt="README 布局示例"></p>
+<p align="center"><img src="./res/fondo.png" width="600" alt="README 布局示意图"></p>
 
-<p align="center"><em>上图展示了页面的效果。请在 <a href="https://github.com/ninpl/README-Template">xx.doc</a> 中查看。</em></p>
+<p align="center"><em>这是布局示意图。请替换为项目截图或插图。</em></p>
 
 ## :octocat: ‎ <sup><sub><samp>你好！感谢访问！</samp></sub></sup>
 
